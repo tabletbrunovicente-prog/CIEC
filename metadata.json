@@ -1,0 +1,8 @@
+{
+  "name": "FerroVia Control",
+  "description": "Sistema de Cadastro, Gestão e Tratamento de Anomalias Ferroviárias com foco em inspeção visual e controle técnico.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
